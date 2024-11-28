@@ -94,25 +94,25 @@ Förslag för att komma igång: Börja med att bygga en enkelt client-server-app
 <a id="backlog"></a>
 # Backlog (kravspec funktionalitet)
 
-- Det ska vara minst 2 frågor per spel. (I det riktiga spelet har man 3 frågor, i 6 olika kategorier, per spel, men detta kommer att ta lång tid att testa av om ni bygger från början. Börja med bara två frågor och få det att funka först, sen kan ni bygga ut) **(OBL, DELMÅL)**
-- Frågorna ska vara indelade i olika ämneskategorier. **(OBL)**
-- Frågorna i spelet ska vara uppdelade i ronder med initialt 2 frågor/rond så att vi sammanlagt har 2 ronder/spel och sammanlagt 4 frågor/spel. (Även denna punkt är till för att få till rond- hanteringen initialt utan att det tar för lång tid att testa av, ni kommer att behöva bygga ut detta sen) **(OBL, DELMÅL)**
-- Det ska gå att ställa in hur många frågor som ska finnas i en rond och hur många ronder som ska ingå i ett spel, via en Properties-fil. Denna fil ska ligga på server-sidan och är tänkt för en administratör att ändra properties i. **(OBL)**
-- De frågor som ingår i samma rond ska tillhöra samma kategori. **(OBL)**
-- Programmet ska hålla reda på antal poäng som en användare har per rond. **(OBL)**
+- KLAR: Det ska vara minst 2 frågor per spel. (I det riktiga spelet har man 3 frågor, i 6 olika kategorier, per spel, men detta kommer att ta lång tid att testa av om ni bygger från början. Börja med bara två frågor och få det att funka först, sen kan ni bygga ut) **(OBL, DELMÅL)**
+- KLAR: Frågorna ska vara indelade i olika ämneskategorier. **(OBL)**
+- KLAR: Frågorna i spelet ska vara uppdelade i ronder med initialt 2 frågor/rond så att vi sammanlagt har 2 ronder/spel och sammanlagt 4 frågor/spel. (Även denna punkt är till för att få till rond- hanteringen initialt utan att det tar för lång tid att testa av, ni kommer att behöva bygga ut detta sen) **(OBL, DELMÅL)**
+- KLAR: Det ska gå att ställa in hur många frågor som ska finnas i en rond och hur många ronder som ska ingå i ett spel, via en Properties-fil. Denna fil ska ligga på server-sidan och är tänkt för en administratör att ändra properties i. **(OBL)**
+- KLAR: De frågor som ingår i samma rond ska tillhöra samma kategori. **(OBL)**
+- KLAR: Programmet ska hålla reda på antal poäng som en användare har per rond. **(OBL)**
 - **Ni har viss frihet när ni bygger spelmotorn, det måste inte vara *exakt* som den riktiga Quizkampen, så länge som vi har, i princip, samma spelupplevelse. Här är 2 förslag på hur spelet kan funka**
-    - **Alternativ 1:** En användare ska kunna ansöka om att få spela från klienten (kan ske implicit när klienten startas). När servern har mottagit ”spelansökningar” från två olika klienter sätts ett spel igång och dessa två användare får spela mot varandra.
-    - **Alternativ 2:** När en spelare ansluter börjar hens spel och hen får svara på den första rundan frågor tills vidare, när nästa spelare ansluter blir hen inkopplad i det påbörjade spelet och får göra frågorna i rond 1. (detta är liknande funktionalitet som i ”Spel mot slumpad spelare” i riktiga Quizkampen)
-    - Ett av alternativen är **(OBL)**
-- Man ska kunna vara två spelare per spel som spelar mot varandra och turas om att svara på frågorna i en rond på ett koordinerat sätt. **(OBL)**
-- Klientapplikationen ska ha ett grafiskt interface där varje fråga och de fyra svarsalternativen visas. Svarsalternativen visas på var sin knapp. När användaren trycker på en knapp ska den byta färg och för att markera om användaren svarade rätt eller fel. **GUI:t måste inte likna den riktiga Quizkampen, ni har konstnärlig frihet att låta appen se hur hur ni vill så länge som den implementerar grundfunktioneliteten som finns i Quizkampen (OBL)**
-- Godtyckligt antal spelare ska kunna spela parallellt, två och två. **(OBL)**
+    - Ej vald: **Alternativ 1:** En användare ska kunna ansöka om att få spela från klienten (kan ske implicit när klienten startas). När servern har mottagit ”spelansökningar” från två olika klienter sätts ett spel igång och dessa två användare får spela mot varandra.
+    - KLAR: **Alternativ 2:** När en spelare ansluter börjar hens spel och hen får svara på den första rundan frågor tills vidare, när nästa spelare ansluter blir hen inkopplad i det påbörjade spelet och får göra frågorna i rond 1. (detta är liknande funktionalitet som i ”Spel mot slumpad spelare” i riktiga Quizkampen)
+    - KLAR: Ett av alternativen är **(OBL)**
+- KLAR: Man ska kunna vara två spelare per spel som spelar mot varandra och turas om att svara på frågorna i en rond på ett koordinerat sätt. **(OBL)**
+- KLAR: Klientapplikationen ska ha ett grafiskt interface där varje fråga och de fyra svarsalternativen visas. Svarsalternativen visas på var sin knapp. När användaren trycker på en knapp ska den byta färg och för att markera om användaren svarade rätt eller fel. **GUI:t måste inte likna den riktiga Quizkampen, ni har konstnärlig frihet att låta appen se hur hur ni vill så länge som den implementerar grundfunktioneliteten som finns i Quizkampen (OBL)**
+- KLAR: Godtyckligt antal spelare ska kunna spela parallellt, två och två. **(OBL)**
 - ***Utvisning av resultat:***
-    - När en användare börjar spela i en rond ska användarens resultat för ronden vara dolt för motståndaren tills motståndaren också har svarat. **(OBL)**
-    - Vice versa: När en användares motståndare börjar spela i en rond ska motståndarens resultat för ronden vara dolt för användaren tills användaren har svarat klart. **(OBL)**
-    - När ett spel avslutas ska bägge spelare kunna se resultat för bägge spelare. **(OBL)**
-    - När bägge spelare har spelat en rond ska bägge spelare få se bägge spelares resultat för ronden. **(OBL)**
-    - När bägge spelare har spelat en rond ska bägge spelare få se bägge spelares resultat för denna rond och för tidigare spelade ronder i detta spel. **(OBL)**
+    - KLAR: När en användare börjar spela i en rond ska användarens resultat för ronden vara dolt för motståndaren tills motståndaren också har svarat. **(OBL)**
+    - KLAR: Vice versa: När en användares motståndare börjar spela i en rond ska motståndarens resultat för ronden vara dolt för användaren tills användaren har svarat klart. **(OBL)**
+    - KLAR: När ett spel avslutas ska bägge spelare kunna se resultat för bägge spelare. **(OBL)**
+    - KLAR: När bägge spelare har spelat en rond ska bägge spelare få se bägge spelares resultat för ronden. **(OBL)**
+    - KLAR: När bägge spelare har spelat en rond ska bägge spelare få se bägge spelares resultat för denna rond och för tidigare spelade ronder i detta spel. **(OBL)**
 
 ***Ej obligatoriskt:***
 
