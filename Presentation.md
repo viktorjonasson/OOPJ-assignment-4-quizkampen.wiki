@@ -8,3 +8,5 @@ Det är många som har frågat om vad som ska sägas på redovisningarna. Taken 
 * Et git-hub, visa och berätta hur ni har jobbat med mergning och branchning 
 * Hur det har gått att jobba i grupp
 * Lärdomar, både positiva och negativa. Vad gjorde ni som var bra och finns det något ni aldrig kommer att göra om?
+
+## Vår presentation:
